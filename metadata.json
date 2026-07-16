@@ -1,0 +1,6 @@
+{
+  "name": "BYU-Idaho SOC 202 Roleplay Simulator",
+  "description": "An interactive final exam assessment simulator for BYU-Idaho sociology students to practice social competency and communication skills in a roleplay with classmate Alex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
